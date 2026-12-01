@@ -1,2 +1,2 @@
-# tino-bot
-Whatsapp bot
+# rishu-bot
+
